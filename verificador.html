@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>URL oficial </title>
+  <link rel="stylesheet" href="estilos.css">
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Verificador de Enlaces</title>
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+  <div class="container">
+    <!-- Verificador -->
+    <div class="box">
+      <button id="alerta">INFORMACION</button>
+      <div class="header-box">
+        <br><br>
+        <p class="logo">verificador<span style="font-size:.5em; font-style: normal; font-weight: 400;"> URL</span></p>
+      </div>
+      <br><br><br>
+      <span id="exibir"></span>
+      <br><br><br>
+
+      <div style="display: flex; flex-direction: column; align-items: center;">
+        <input type="text" id="inputLink" placeholder="Introduce el enlace" />
+        <div style="margin-top: 10px;">
+          <button onclick="verifyLink()">Verificar</button>
+          <button onclick="clearLink()">Borrar</button>
+        </div>
+        <p id="result"></p>
+      </div>
+    </div>
+
+    <!-- Panel de sugerencias -->
+    <div id="suggestions" class="suggestions-panel">
+      <h4>🔗 Enlaces oficiales sugeridos:</h4>
+      <div id="suggestionLinks"></div>
+    </div>
+  </div>
+
+  <!-- Modal -->
+ <div id="modal-alert" class="modal-container">
+   <div class="modal">
+      <button class="fechar">X</button>
+      <div class="">
+        <h2>VERiFICA LOS ENLACES INGRESADOS POR MEDIO DE SU URL</h2>
+         <br>
+         <p style="font-size:.9em;"> 
+           Beneficios clave del programa:
+             <br>
+         <p style="font-size:.9em;"> 
+           •	Prevención de fraudes digitales y estafas en línea.
+            <br>
+         <p style="font-size:.9em;"> 
+           •	Mayor confianza para los usuarios al hacer clic en enlaces desconocidos.
+            <br>
+         <p style="font-size:.9em;"> 
+           •	Protección contra páginas falsas que imitan sitios oficiales.
+            <br>
+         <p style="font-size:.9em;"> 
+           •	Verificación rápida y automatizada sin necesidad de conocimientos técnicos.
+           
+<br><br> cuide su informacion</p>
+         <br>
+         <div style="display:flex">
+           <a href="https://www.youtube.com/watch?v=jmr6aJKh0jQ" target="_blank"><div  id = "button" > informate</div></a> &nbsp;&nbsp; 
+            <a href="https://aws.amazon.com/es/what-is/cybersecurity/#:~:text=La%20ciberseguridad%20es%20la%20práctica,cliente%20y%20cumplir%20la%20normativa." target="_blank"><div  id = "button" > conoce mas</div></a> &nbsp;&nbsp; 
+            <a 
+          </div>
+      </div>
+   </div>
+</div>
+  <script src="modal.js"></script>
+</body>
+</html>
+<!-- partial -->
+  <script  src="modal.js"></script>
+
+</body>
+</html>
